@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Simultaneous Equations | Activity </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">Simultaneous Equations</div>
+        <button class="nav-toggle">&#9776;</button>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="background.html">Background</a></li>
+            <li><a href="analyse.html">Analyse</a></li>
+            <li><a href="activity.html" class="active">Activity</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="main-content">
+<section class="content-section">
+    <h1>Interactive Equation Solver</h1>
+
+   <form id="solverForm">
+    <h2>Enter equation coefficients:</h2>
+
+    <!-- ROW 1 (a1, b1, c1)-->
+    <label>a₁x + b₁y = c₁</label>
+
+    <label for="a1">a₁</label>
+    <input type="number" id="a1" placeholder="a₁" required>
+
+    <label for="b1">b₁</label>
+    <input type="number" id="b1" placeholder="b₁" required>
+
+    <label for="c1">c₁</label>
+    <input type="number" id="c1" placeholder="c₁" required>
+
+    <!-- ROW 2 (a2, b2, c2)-->
+    <label>a₂x + b₂y = c₂</label>
+
+    <label for="a2">a₂</label>
+    <input type="number" id="a2" placeholder="a₂" required>
+
+    <label for="b2">b₂</label>
+    <input type="number" id="b2" placeholder="b₂" required>
+
+    <label for="c2">c₂</label>
+    <input type="number" id="c2" placeholder="c₂" required>
+
+    <button type="submit" class="btn-primary">Solve</button>
+</form>
+
+
+    <h2>Solution:</h2>
+    <p id="solutionOutput">Enter values and click Solve.</p>
+
+</section>
+</div>
+
+<footer>
+    &copy; 2025 Simultaneous Equations
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
